@@ -1,0 +1,425 @@
+{
+  "version": "v2026.12.01.0026.1",
+  "main": "b6e9dda322ab7440567c0306295f3baf45067aeb",
+  "source_branches": 9,
+  "source_prs": 5,
+  "rows": [
+    {
+      "branch": "docs/v2026.11.11.1500-app-doc-refresh",
+      "sha": "2aafa08103f1b7e00a47389294b0afb359db88f3",
+      "prs": [],
+      "merge_tree_exit": 0,
+      "ancestor": true,
+      "change_count": 0,
+      "paths_integrated": [],
+      "paths_held": [],
+      "state": "ALREADY_REACHABLE_MAIN"
+    },
+    {
+      "branch": "feat/app-api-universal-v1.0.17",
+      "sha": "387247bee8ccaf42c646611811af5f5666ef6e10",
+      "prs": [],
+      "merge_tree_exit": 1,
+      "ancestor": false,
+      "change_count": 18,
+      "paths_integrated": [
+        "docs/updates/2026-09-22-app-v1.0.17-internal.ko.md",
+        "docs/updates/2026-09-23-app-v1.0.18-internal.ko.md"
+      ],
+      "paths_held": [
+        {
+          "status": "M",
+          "path": "app/build.gradle.kts"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/model/DataModels.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiTelemetryInterceptor.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/RealtimeLobbyClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/RealtimeMarketClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/PrivateChatViewModel.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/MobileApiContractTest.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiClientRequestTest.kt"
+        },
+        {
+          "status": "M",
+          "path": "implementation_plan.md"
+        }
+      ],
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
+    },
+    {
+      "branch": "feat/chat-level-admin-v1.0.13",
+      "sha": "c356379ebefc2ddd242a5e58e030f3f5c048f5c4",
+      "prs": [],
+      "merge_tree_exit": 1,
+      "ancestor": false,
+      "change_count": 1,
+      "paths_integrated": [],
+      "paths_held": [
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt"
+        }
+      ],
+      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+    },
+    {
+      "branch": "security/prevent-sensitive-uploads-v2026.11.18.11",
+      "sha": "37a19ffe7c90544454cb3235a71e2138d88bab55",
+      "prs": [],
+      "merge_tree_exit": 0,
+      "ancestor": false,
+      "change_count": 9,
+      "paths_integrated": [],
+      "paths_held": [
+        {
+          "status": "A",
+          "path": ".github/CODEOWNERS"
+        },
+        {
+          "status": "A",
+          "path": ".github/workflows/sensitive-files.yml"
+        },
+        {
+          "status": "M",
+          "path": ".gitignore"
+        },
+        {
+          "status": "A",
+          "path": "scripts/security/check_sensitive_files.py"
+        },
+        {
+          "status": "A",
+          "path": "scripts/security/test_check_sensitive_files.py"
+        }
+      ],
+      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+    },
+    {
+      "branch": "feat/app-full-api-parity-v1.0.19",
+      "sha": "0c903285dac38e589630406fdf962a9d2500f1ea",
+      "prs": [
+        23
+      ],
+      "merge_tree_exit": 1,
+      "ancestor": false,
+      "change_count": 27,
+      "paths_integrated": [
+        "docs/updates/2026-09-23-app-v1.0.19-internal.ko.md"
+      ],
+      "paths_held": [
+        {
+          "status": "M",
+          "path": "app/build.gradle.kts"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/MainActivity.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/model/DataModels.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiFeatureRegistry.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiTelemetryInterceptor.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/RealtimeLobbyClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/RealtimeMarketClient.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AllFeaturesScreen.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/AllFeaturesViewModel.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/PrivateChatViewModel.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/MobileApiContractTest.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiClientRequestTest.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiFeatureRegistryTest.kt"
+        },
+        {
+          "status": "M",
+          "path": "implementation_plan.md"
+        }
+      ],
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
+    },
+    {
+      "branch": "feat/all-api-integration-v1.0.18",
+      "sha": "f16ca786b5a199861ead2c3772a1d34f6d78d4ab",
+      "prs": [
+        24
+      ],
+      "merge_tree_exit": 1,
+      "ancestor": false,
+      "change_count": 15,
+      "paths_integrated": [],
+      "paths_held": [
+        {
+          "status": "M",
+          "path": "app/build.gradle.kts"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/assets/full_app_api_catalog.json"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/assets/mobile_api_contract.json"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/MainActivity.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiTelemetryInterceptor.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/AppCapabilityContract.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/RealtimeLobbyClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/RealtimeMarketClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/FeatureCenterScreen.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/AdminViewModel.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/AppCapabilityContractTest.kt"
+        },
+        {
+          "status": "M",
+          "path": "implementation_plan.md"
+        }
+      ],
+      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+    },
+    {
+      "branch": "feat/all-api-integration-v1.0.18-admin",
+      "sha": "ce15b8a5a39e1732f78f8be3c8891cb401d71653",
+      "prs": [
+        25
+      ],
+      "merge_tree_exit": 1,
+      "ancestor": false,
+      "change_count": 20,
+      "paths_integrated": [
+        "docs/updates/2026-09-25-app-v1.0.18-internal.ko.md",
+        "docs/updates/2026-09-25-app-v1.0.18-internal.md",
+        "docs/updates/2026-09-25-app-v1.0.18.ko.md",
+        "docs/updates/2026-09-25-app-v1.0.18.md"
+      ],
+      "paths_held": [
+        {
+          "status": "M",
+          "path": "app/build.gradle.kts"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/MainActivity.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiTelemetryInterceptor.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/AppCapabilityCatalog.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/data/repository/MoneyverseRepositories.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CapabilityScreen.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt"
+        },
+        {
+          "status": "M",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/AdminViewModel.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/CapabilityViewModel.kt"
+        },
+        {
+          "status": "A",
+          "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/AppCapabilityCatalogTest.kt"
+        },
+        {
+          "status": "M",
+          "path": "implementation_plan.md"
+        },
+        {
+          "status": "A",
+          "path": "tools/api_coverage_scan.py"
+        },
+        {
+          "status": "A",
+          "path": "tools/generate_capability_catalog.py"
+        }
+      ],
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
+    },
+    {
+      "branch": "docs/all-agent-testgate-20261126",
+      "sha": "25cb518f12c753dcead106e8832b5d9061d32a11",
+      "prs": [
+        31
+      ],
+      "merge_tree_exit": 0,
+      "ancestor": false,
+      "change_count": 8,
+      "paths_integrated": [
+        "docs/PROJECT_OPERATING_INSTRUCTIONS.md",
+        "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.ko.md",
+        "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.md",
+        "docs/updates/v2026.11.26.TESTGATE.1-github.md",
+        "docs/worklog/2026-11-26-all-agent-testgate.md"
+      ],
+      "paths_held": [
+        {
+          "status": "A",
+          "path": "AGENTS.md"
+        },
+        {
+          "status": "A",
+          "path": "CLAUDE.md"
+        },
+        {
+          "status": "A",
+          "path": "GEMINI.md"
+        }
+      ],
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
+    },
+    {
+      "branch": "docs/native-app-hold-20261126",
+      "sha": "c466e8c36c5b74ca3c428adfa669d950b5279b70",
+      "prs": [
+        32
+      ],
+      "merge_tree_exit": 0,
+      "ancestor": false,
+      "change_count": 1,
+      "paths_integrated": [
+        "docs/NATIVE_APP_DEVELOPMENT_HOLD_20261126.md"
+      ],
+      "paths_held": [],
+      "state": "DOCUMENT_PATHS_INTEGRATED"
+    }
+  ],
+  "scope": "File-level doc evidence integration, not PR merges, runtime or release approval. All original heads preserved.",
+  "local_trial_commit": "ccf6f5ccddda89b02748393ae662b57edc3d96ac",
+  "local_trial_scope": "Isolated bare Git merge-tree trial only; no runtime tests, no remote code push. Explicit do-not-merge branches excluded from aggregate trial."
+}
