@@ -22,7 +22,10 @@
       "merge_tree_exit": 1,
       "ancestor": false,
       "change_count": 18,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/updates/2026-09-22-app-v1.0.17-internal.ko.md",
+        "docs/updates/2026-09-23-app-v1.0.18-internal.ko.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -69,35 +72,11 @@
           "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiClientRequestTest.kt"
         },
         {
-          "status": "A",
-          "path": "docs/updates/2026-09-22-app-v1.0.17-internal.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-22-app-v1.0.17.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-22-app-v1.0.17.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.18-internal.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.18.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.18.md"
-        },
-        {
           "status": "M",
           "path": "implementation_plan.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "feat/chat-level-admin-v1.0.13",
@@ -138,22 +117,6 @@
         },
         {
           "status": "A",
-          "path": "docs/updates/v2026.11.18.11-sensitive-upload-guard.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.18.11-sensitive-upload-guard.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-18-sensitive-upload-guard-v2026.11.18.11.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-18-sensitive-upload-guard-v2026.11.18.11.md"
-        },
-        {
-          "status": "A",
           "path": "scripts/security/check_sensitive_files.py"
         },
         {
@@ -172,7 +135,9 @@
       "merge_tree_exit": 1,
       "ancestor": false,
       "change_count": 27,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/updates/2026-09-23-app-v1.0.19-internal.ko.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -243,47 +208,11 @@
           "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiFeatureRegistryTest.kt"
         },
         {
-          "status": "A",
-          "path": "docs/updates/2026-09-22-app-v1.0.17-internal.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-22-app-v1.0.17.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-22-app-v1.0.17.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.18-internal.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.18.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.18.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.19-internal.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.19.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-23-app-v1.0.19.md"
-        },
-        {
           "status": "M",
           "path": "implementation_plan.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "feat/all-api-integration-v1.0.18",
@@ -368,7 +297,12 @@
       "merge_tree_exit": 1,
       "ancestor": false,
       "change_count": 20,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/updates/2026-09-25-app-v1.0.18-internal.ko.md",
+        "docs/updates/2026-09-25-app-v1.0.18-internal.md",
+        "docs/updates/2026-09-25-app-v1.0.18.ko.md",
+        "docs/updates/2026-09-25-app-v1.0.18.md"
+      ],
       "paths_held": [
         {
           "status": "M",
@@ -423,22 +357,6 @@
           "path": "app/src/test/java/com/example/woldeokmoneyverse/data/remote/AppCapabilityCatalogTest.kt"
         },
         {
-          "status": "A",
-          "path": "docs/updates/2026-09-25-app-v1.0.18-internal.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-25-app-v1.0.18-internal.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-25-app-v1.0.18.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/2026-09-25-app-v1.0.18.md"
-        },
-        {
           "status": "M",
           "path": "implementation_plan.md"
         },
@@ -451,7 +369,7 @@
           "path": "tools/generate_capability_catalog.py"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/all-agent-testgate-20261126",
@@ -462,7 +380,13 @@
       "merge_tree_exit": 0,
       "ancestor": false,
       "change_count": 8,
-      "paths_integrated": [],
+      "paths_integrated": [
+        "docs/PROJECT_OPERATING_INSTRUCTIONS.md",
+        "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.ko.md",
+        "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.md",
+        "docs/updates/v2026.11.26.TESTGATE.1-github.md",
+        "docs/worklog/2026-11-26-all-agent-testgate.md"
+      ],
       "paths_held": [
         {
           "status": "A",
@@ -475,29 +399,9 @@
         {
           "status": "A",
           "path": "GEMINI.md"
-        },
-        {
-          "status": "M",
-          "path": "docs/PROJECT_OPERATING_INSTRUCTIONS.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.ko.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/operations/ALL_AGENT_TEST_GATE_v2026.11.26.1.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/updates/v2026.11.26.TESTGATE.1-github.md"
-        },
-        {
-          "status": "A",
-          "path": "docs/worklog/2026-11-26-all-agent-testgate.md"
         }
       ],
-      "state": "HELD_NON_DOCUMENT_OR_UNREVIEWED_BRANCH"
+      "state": "PARTIAL_DOCUMENT_EVIDENCE_INTEGRATED"
     },
     {
       "branch": "docs/native-app-hold-20261126",
@@ -515,5 +419,7 @@
       "state": "DOCUMENT_PATHS_INTEGRATED"
     }
   ],
-  "scope": "File-level doc evidence integration, not PR merges, runtime or release approval. All original heads preserved."
+  "scope": "File-level doc evidence integration, not PR merges, runtime or release approval. All original heads preserved.",
+  "local_trial_commit": "ccf6f5ccddda89b02748393ae662b57edc3d96ac",
+  "local_trial_scope": "Isolated bare Git merge-tree trial only; no runtime tests, no remote code push. Explicit do-not-merge branches excluded from aggregate trial."
 }

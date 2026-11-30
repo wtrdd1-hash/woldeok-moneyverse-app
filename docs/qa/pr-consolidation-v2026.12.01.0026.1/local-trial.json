@@ -1,0 +1,163 @@
+[
+  {
+    "branch": "docs/v2026.11.11.1500-app-doc-refresh",
+    "sha": "2aafa08103f1b7e00a47389294b0afb359db88f3",
+    "prs": [],
+    "state": "ALREADY_MAIN",
+    "detail": []
+  },
+  {
+    "branch": "feat/app-api-universal-v1.0.17",
+    "sha": "387247bee8ccaf42c646611811af5f5666ef6e10",
+    "prs": [],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt",
+      "app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiClientRequestTest.kt",
+      "implementation_plan.md",
+      "",
+      "Auto-merging app/build.gradle.kts",
+      "CONFLICT (content): Merge conflict in app/build.gradle.kts",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/model/DataModels.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt",
+      "Auto-merging app/src/test/java/com/example/woldeokmoneyverse/MobileApiContractTest.kt",
+      "Auto-merging app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiClientRequestTest.kt",
+      "CONFLICT (add/add): Merge conflict in app/src/test/java/com/example/woldeokmoneyverse/data/remote/ApiClientRequestTest.kt",
+      "Auto-merging implementation_plan.md",
+      "CONFLICT (content): Merge conflict in implementation_plan.md"
+    ]
+  },
+  {
+    "branch": "feat/chat-level-admin-v1.0.13",
+    "sha": "c356379ebefc2ddd242a5e58e030f3f5c048f5c4",
+    "prs": [],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt"
+    ]
+  },
+  {
+    "branch": "security/prevent-sensitive-uploads-v2026.11.18.11",
+    "sha": "37a19ffe7c90544454cb3235a71e2138d88bab55",
+    "prs": [],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "feat/app-full-api-parity-v1.0.19",
+    "sha": "0c903285dac38e589630406fdf962a9d2500f1ea",
+    "prs": [
+      23
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt",
+      "implementation_plan.md",
+      "",
+      "Auto-merging app/build.gradle.kts",
+      "CONFLICT (content): Merge conflict in app/build.gradle.kts",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/MainActivity.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/model/DataModels.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/CommunityScreen.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt",
+      "Auto-merging app/src/test/java/com/example/woldeokmoneyverse/MobileApiContractTest.kt",
+      "Auto-merging implementation_plan.md",
+      "CONFLICT (content): Merge conflict in implementation_plan.md"
+    ]
+  },
+  {
+    "branch": "feat/all-api-integration-v1.0.18",
+    "sha": "f16ca786b5a199861ead2c3772a1d34f6d78d4ab",
+    "prs": [
+      24
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "",
+      "Auto-merging app/build.gradle.kts",
+      "CONFLICT (content): Merge conflict in app/build.gradle.kts",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/MainActivity.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/AdminViewModel.kt",
+      "Auto-merging implementation_plan.md"
+    ]
+  },
+  {
+    "branch": "feat/all-api-integration-v1.0.18-admin",
+    "sha": "ce15b8a5a39e1732f78f8be3c8891cb401d71653",
+    "prs": [
+      25
+    ],
+    "state": "LOCAL_TRIAL_CONFLICT_OR_ERROR",
+    "detail": [
+      "app/build.gradle.kts",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt",
+      "implementation_plan.md",
+      "",
+      "Auto-merging app/build.gradle.kts",
+      "CONFLICT (content): Merge conflict in app/build.gradle.kts",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/MainActivity.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/ApiClient.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/data/remote/MoneyverseApi.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/data/repository/MoneyverseRepositories.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/AdminScreen.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt",
+      "CONFLICT (content): Merge conflict in app/src/main/java/com/example/woldeokmoneyverse/ui/screen/MyScreen.kt",
+      "Auto-merging app/src/main/java/com/example/woldeokmoneyverse/ui/viewmodel/AdminViewModel.kt",
+      "Auto-merging implementation_plan.md",
+      "CONFLICT (content): Merge conflict in implementation_plan.md"
+    ]
+  },
+  {
+    "branch": "docs/all-agent-testgate-20261126",
+    "sha": "25cb518f12c753dcead106e8832b5d9061d32a11",
+    "prs": [
+      31
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  },
+  {
+    "branch": "docs/native-app-hold-20261126",
+    "sha": "c466e8c36c5b74ca3c428adfa669d950b5279b70",
+    "prs": [
+      32
+    ],
+    "state": "LOCAL_TRIAL_MERGED",
+    "detail": []
+  }
+]
